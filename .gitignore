@@ -1,0 +1,23 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Private application data
+*.db
+aura_data.json
+
+# Local VS Code settings
+.vscode/settings.json
+
+# Node
+node_modules/
+
+# Other
+.DS_Store
